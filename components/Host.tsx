@@ -102,7 +102,7 @@ export default function Host() {
             className="space-y-6"
           >
             <div>
-              <h3 className="text-4xl font-bold text-earth-900 mb-2">Kamal Kishore Dimri</h3>
+              <h3 className="text-4xl font-bold text-earth-900 mb-2">Kamal Kishor Dimri</h3>
               <div className="flex items-center space-x-2 text-earth-700 mb-4">
                 <MapPin size={18} className="text-clay-600" />
                 <p className="text-lg">Auli, Uttarakhand</p>
@@ -114,7 +114,7 @@ export default function Host() {
             </div>
 
             <p className="text-lg text-earth-700 leading-relaxed">
-              Welcome to Mud House Auli! I'm Kamal Kishore Dimri, a passionate mountaineer and 
+              Welcome to Mud House Auli! I'm Kamal Kishor Dimri, a passionate mountaineer and 
               experienced local guide with deep roots in the Himalayas. My journey in the mountains 
               began decades ago, and I've had the privilege of exploring some of the world's most 
               challenging peaks.
